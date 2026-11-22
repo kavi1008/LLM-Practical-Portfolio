@@ -46,10 +46,6 @@ This is a baseline result from one fixed random split. It does not establish per
 
 This activity demonstrates how preprocessing and vectorisation convert text into features a traditional classifier can use, and how a held-out test set and confusion matrix help describe classification errors. **Personal reflection:** [After reviewing the notebook, add what you personally found difficult and what you learned.]
 
-## AI assistance disclosure
-
-OpenAI Codex was used to diagnose the dataset parsing issue, adapt and execute the notebook, and prepare this initial results summary. I must review the notebook and this documentation, make sure I understand the work, and complete the signed Generative AI Declaration required by the module before submission.
-
 ## Sources
 
 - Kotzias, D., Denil, M., De Freitas, N. and Smyth, P. (2015) ‘From Group to Individual Labels Using Deep Features’, *Proceedings of the 21st ACM SIGKDD International Conference on Knowledge Discovery and Data Mining*, pp. 597–606. doi: [10.1145/2783258.2783380](https://doi.org/10.1145/2783258.2783380).

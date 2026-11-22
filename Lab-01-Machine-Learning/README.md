@@ -1,63 +1,63 @@
-# Lab 1: Sentiment Analysis with Traditional Machine Learning
+# Lab 01: Machine Learning
 
 ## Objective
 
-Use labelled review sentences to practise text preprocessing, exploratory analysis, bag-of-words features, supervised classification, and evaluation.
+Practise natural language processing by preparing labelled review sentences, exploring language used in positive and negative reviews, and training a traditional machine learning classifier.
 
-## Notebook
+## Practical Information
 
-Open [Lab_sheet01.ipynb](./notebooks/Lab_sheet01.ipynb). The notebook combines the IMDb, Yelp, and Amazon review sentences, cleans the text, explores frequent words by class, creates a stratified 80/20 train/test split, trains a LinearSVC classifier using CountVectorizer features, reports evaluation metrics, and predicts sentiment for a new sentence.
+- Topic: text preprocessing, bag-of-words features, and sentiment classification
+- Programming language: Python
+- Main libraries: pandas, scikit-learn, and matplotlib
+- Dataset: UCI Sentiment Labelled Sentences
+- Notebook: [Lab_sheet01.ipynb](./notebooks/Lab_sheet01.ipynb)
 
-### Get the data and run the notebook
+## Dataset
 
-The dataset files are not stored in this portfolio. Download the UCI Sentiment Labelled Sentences dataset and unzip it. Use these three files:
-
-- imdb_labelled.txt
-- yelp_labelled.txt
-- amazon_cells_labelled.txt
-
-In Google Colab, upload the notebook, run this in a new cell, and select the three text files:
+The notebook uses the IMDb, Yelp, and Amazon review sentence files from the UCI dataset. Together they contain 3,000 labelled sentences: 1,500 positive and 1,500 negative. The dataset files are not stored in this repository. Download and unzip the dataset from the [UCI dataset page](https://archive.ics.uci.edu/dataset/331/sentiment%2Blabelled%2Bsentences), then use imdb_labelled.txt, yelp_labelled.txt, and amazon_cells_labelled.txt. In Google Colab, upload the three files with this code in a new cell:
 
 from google.colab import files
 uploaded = files.upload()
 
-The notebook will find them in Colab's /content directory. If you run it locally, place the files in a data/ folder under Lab-01-Machine-Learning/.
+The notebook checks Colab's /content folder. For local use, put the files in a data/ folder under Lab-01-Machine-Learning/.
 
-## Results
+## Tasks
 
-With the included fixed split (random_state=42), the combined dataset contains 3,000 sentences, evenly split between positive and negative. The training set has 2,400 examples and the test set has 600. The CountVectorizer creates 4,473 features.
+1. Load and combine the labelled sentences from the three sources.
+2. Clean the review text and compare original and processed examples.
+3. Explore frequent words in the positive and negative classes.
+4. Split the data into stratified training and test sets.
+5. Convert text to bag-of-words features.
+6. Train a LinearSVC sentiment classifier.
+7. Evaluate the model and inspect its confusion matrix.
+8. Predict sentiment for a new sentence.
 
-| Metric | Test result |
-| --- | ---: |
-| Accuracy | 81.67% |
-| Precision (positive class) | 81.67% |
-| Recall (positive class) | 81.67% |
-| F1 score (positive class) | 81.67% |
+## Implementation
 
-The confusion matrix (actual labels as rows, predicted labels as columns; Negative then Positive) is [[245, 55], [55, 245]]. The example sentence “The food was delicious and the service was excellent” was predicted as Positive. The notebook includes the detailed classification report and confusion matrix plot.
+The notebook loads the tab-separated sentence files, preserves quotation marks during parsing, and cleans the text before analysis. It uses CountVectorizer to create bag-of-words features and a stratified 80/20 split with random_state=42. The classifier is LinearSVC. The notebook reports accuracy, positive-class precision, recall, and F1, displays a confusion matrix, and predicts a new example sentence. The full code and executed outputs are in the notebook linked above.
 
-## Observations and limitations
+## Results and Evidence
 
-The starter notebook initially loaded only 748 IMDb rows because pandas treated quotation marks in the review text as CSV syntax. Setting quoting=csv.QUOTE_NONE preserves those marks as ordinary text and allows all 3,000 rows to load.
+The combined dataset has 3,000 sentences, with 2,400 used for training and 600 for testing. CountVectorizer creates 4,473 features. On this split, accuracy, positive-class precision, recall, and F1 are all 81.67%. The confusion matrix, with actual labels as rows and predicted labels as columns (Negative then Positive), is [[245, 55], [55, 245]]. The example sentence “The food was delicious and the service was excellent” is classified as Positive.
 
-Common words such as “the”, “and”, and “a” occur frequently in both classes. Positive reviews also frequently use words such as “great” and “good”, while “not” is common in negative reviews. The cleaning rule removes punctuation and apostrophes, and bag-of-words does not preserve word order or phrase meaning. This is a baseline from one fixed split, not a guarantee of performance on every review source.
-
-## Screenshots to add
-
-Save screenshots in the screenshots/ folder. Capture your own notebook run, with outputs visible:
+Add your notebook screenshots to the screenshots/ folder:
 
 1. 01-data-loading.png — dataset size and positive/negative label counts.
-2. 02-preprocessing-exploration.png — original versus cleaned text, examples, and frequent words.
-3. 03-model-evaluation.png — train/test sizes, feature shapes, evaluation metrics, and classification report.
+2. 02-preprocessing-exploration.png — original and cleaned text, examples, and frequent words.
+3. 03-model-evaluation.png — split sizes, feature shape, metrics, and classification report.
 4. 04-confusion-matrix.png — the plotted confusion matrix.
-5. 05-new-sentence.png — the prediction for your chosen test sentence.
+5. 05-new-sentence.png — the prediction for a sentence you choose.
 
-## Learning outcomes
+## Observations
 
-The activity demonstrates how text is converted into numerical features for a classifier and how a held-out set and confusion matrix describe model performance. Add a short personal reflection about what you found difficult and what you learned.
+The original notebook parser treated quote marks in the review text as CSV syntax, causing some rows to be missed. Setting quoting=csv.QUOTE_NONE lets the notebook load all 3,000 sentences. Words such as “the,” “and,” and “a” are frequent in both classes; “great” and “good” occur often in positive reviews, while “not” is common in negative reviews. Bag-of-words does not preserve word order or phrase meaning, and these metrics describe one fixed test split.
+
+## Learning Outcomes
+
+This practical shows how text cleaning and vectorization turn sentences into features a classifier can use. It also provides practice interpreting a held-out test set, classification metrics, and a confusion matrix. Add a short reflection in your own words about what you learned and what you found challenging.
 
 ## Sources
 
-- Kotzias, D., Denil, M., De Freitas, N. and Smyth, P. (2015) ‘From Group to Individual Labels Using Deep Features’, Proceedings of the 21st ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, pp. 597–606. doi: https://doi.org/10.1145/2783258.2783380.
-- UCI Machine Learning Repository (n.d.) Sentiment Labelled Sentences. Available at: https://archive.ics.uci.edu/dataset/331/sentiment%2Blabelled%2Bsentences (Accessed: 22 November 2026).
-- PUSL3205 (n.d.) Lab Sheet 1: Sentiment Analysis Using Traditional Machine Learning [Practical handout].
+- Kotzias, D., Denil, M., De Freitas, N. and Smyth, P. (2015), “From Group to Individual Labels Using Deep Features,” Proceedings of the 21st ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, pp. 597–606. https://doi.org/10.1145/2783258.2783380
+- UCI Machine Learning Repository, Sentiment Labelled Sentences: https://archive.ics.uci.edu/dataset/331/sentiment%2Blabelled%2Bsentences
+- PUSL3205, Lab Sheet 1: Sentiment Analysis Using Traditional Machine Learning.

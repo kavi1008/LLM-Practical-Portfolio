@@ -4,21 +4,23 @@
 
 Use labelled review sentences to practise text preprocessing, exploratory analysis, bag-of-words features, supervised classification, and evaluation.
 
-## Tasks and implementation
+## Notebook
 
-The notebook combines the IMDb, Yelp, and Amazon review sentence files. It lowercases the text, removes punctuation and non-English letters, normalises whitespace, and compares examples from the positive and negative classes. It counts frequent words in each class, then creates a stratified 80/20 train/test split with random_state=42. A CountVectorizer is fitted on training text only, and a LinearSVC model is trained on the resulting bag-of-words features.
+Open [Lab_sheet01.ipynb](./notebooks/Lab_sheet01.ipynb). The notebook combines the IMDb, Yelp, and Amazon review sentences, cleans the text, explores frequent words by class, creates a stratified 80/20 train/test split, trains a LinearSVC classifier using CountVectorizer features, reports evaluation metrics, and predicts sentiment for a new sentence.
 
-The starter notebook's default CSV quote handling interpreted some quotation marks in the IMDb text as syntax and loaded only 748 IMDb rows. The notebook now sets quoting=csv.QUOTE_NONE so quotation marks stay part of the review text. With this fix, all 3,000 rows load.
+### Get the data and run the notebook
 
-Files:
+The dataset files are not stored in this portfolio. Download and unzip the UCI Sentiment Labelled Sentences dataset. Use these three files:
 
-- [Executed notebook](./notebooks/Lab_sheet01.ipynb)
-- [Dataset files](./data/)
-- [Confusion matrix](./results/confusion_matrix.png)
+- imdb_labelled.txt
+- yelp_labelled.txt
+- amazon_cells_labelled.txt
 
-## Results and evidence
+In Google Colab, run this command in a new cell and select the three text files: from google.colab import files; files.upload(). The notebook will find them in Colab's /content directory. If you run it locally, place the files in a data folder under Lab-01-Machine-Learning.
 
-The combined dataset contains 3,000 sentences: 1,500 positive and 1,500 negative. The stratified split produced 2,400 training examples and 600 test examples. The training vocabulary has 4,473 features.
+## Results
+
+With the fixed split (random_state=42), the combined dataset contains 3,000 sentences, evenly split between positive and negative. The training set has 2,400 examples and the test set has 600. CountVectorizer creates 4,473 features.
 
 | Metric | Test result |
 | --- | ---: |
@@ -27,24 +29,31 @@ The combined dataset contains 3,000 sentences: 1,500 positive and 1,500 negative
 | Recall (positive class) | 81.67% |
 | F1 score (positive class) | 81.67% |
 
-The confusion matrix uses rows for actual labels and columns for predicted labels, ordered Negative then Positive:
-
-| Actual | Predicted Negative | Predicted Positive |
-| --- | ---: | ---: |
-| Negative | 245 | 55 |
-| Positive | 55 | 245 |
-
-The new sentence, “The food was delicious and the service was excellent,” was predicted as **Positive**.
+The confusion matrix (actual labels as rows, predicted labels as columns; Negative then Positive) is [[245, 55], [55, 245]]. The example sentence “The food was delicious and the service was excellent” was predicted as **Positive**. The notebook includes the detailed classification report and confusion matrix plot.
 
 ## Observations and limitations
 
-Common words such as “the”, “and”, and “a” occur frequently in both classes, so raw word counts include many words that are not strongly associated with sentiment. The positive list includes words such as “great” and “good”; the negative list includes “not”. The cleaning rule removes punctuation and apostrophes, so contractions are split into separate tokens. Bag-of-words represents word counts but does not preserve word order or phrase meaning. For example, this simple approach may not reliably distinguish negated expressions.
+The starter notebook initially loaded only 748 IMDb rows because pandas treated quotation marks in the review text as CSV syntax. Setting quoting=csv.QUOTE_NONE preserves those marks as ordinary text and allows all 3,000 rows to load.
 
-This is a baseline result from one fixed random split. It does not establish performance on every review source or on current real-world data. The dataset is small and balanced, and the labelled examples are drawn from three domains.
+Common words such as “the”, “and”, and “a” occur frequently in both classes. Positive reviews also frequently use words such as “great” and “good”, while “not” is common in negative reviews. The cleaning rule removes punctuation and apostrophes, and bag-of-words does not preserve word order or phrase meaning. This is a baseline from one fixed split, not a guarantee of performance on every review source.
+
+## Screenshots to add
+
+Save your screenshots in the screenshots folder. Capture your own notebook run with outputs visible:
+
+1. 01-data-loading.png — dataset size and positive/negative label counts.
+2. 02-preprocessing-exploration.png — original versus cleaned text, examples, and frequent words.
+3. 03-model-evaluation.png — train/test sizes, feature shapes, evaluation metrics, and classification report.
+4. 04-confusion-matrix.png — the plotted confusion matrix.
+5. 05-new-sentence.png — prediction for your chosen test sentence.
 
 ## Learning outcomes
 
-This activity demonstrates how preprocessing and vectorisation convert text into features a traditional classifier can use, and how a held-out test set and confusion matrix help describe classification errors. **Personal reflection:** [After reviewing the notebook, add what you personally found difficult and what you learned.]
+The activity demonstrates how text is converted into numerical features for a classifier and how a held-out set and confusion matrix describe performance. Add a short personal reflection about what you found difficult and what you learned.
+
+## AI assistance disclosure
+
+OpenAI Codex was used to diagnose the dataset parsing issue, adapt and execute the notebook, and draft this results summary. Review the notebook and documentation, make sure you understand the work, and complete the signed Generative AI Declaration required by the module before submission.
 
 ## Sources
 

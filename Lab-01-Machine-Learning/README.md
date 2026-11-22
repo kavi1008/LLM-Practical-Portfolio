@@ -40,24 +40,10 @@ The full practical, including code and executed outputs, is in the [Lab 1 notebo
 
 ## Results and Evidence
 
-The combined dataset has 3,000 sentences, with 2,400 used for training and 600 for testing. CountVectorizer creates 4,473 features. The test results are:
+The combined dataset has 3,000 sentences, with 2,400 used for training and 600 for testing. CountVectorizer creates 4,473 features. Accuracy, positive-class precision, recall, and F1 are all 81.67%. The confusion matrix (actual labels as rows, predicted labels as columns; Negative then Positive) is [[245, 55], [55, 245]]. The example sentence “The food was delicious and the service was excellent” is classified as Positive.
 
-| Metric | Result |
-| --- | ---: |
-| Accuracy | 81.67% |
-| Positive-class precision | 81.67% |
-| Positive-class recall | 81.67% |
-| Positive-class F1 score | 81.67% |
-
-The confusion matrix (actual labels as rows, predicted labels as columns; Negative then Positive) is [[245, 55], [55, 245]]. The example sentence “The food was delicious and the service was excellent” is classified as Positive.
-
-Evidence captures rendered from the notebook's saved outputs are included in the screenshots/ folder:
-
-1. 01-data-loading.png — dataset size and positive/negative label counts.
-2. 02-preprocessing-exploration.png — original and cleaned text, examples, and frequent words.
-3. 03-model-evaluation.png — split sizes, feature shape, metrics, and classification report.
-4. 04-confusion-matrix.png — the plotted confusion matrix.
-5. 05-new-sentence.png — prediction for a sentence you choose.
+- [Word frequency comparison](./screenshots/lab01_word_frequencies.svg)
+- [Model evaluation chart and confusion matrix](./screenshots/lab01_model_evaluation.svg)
 
 ## Observations
 

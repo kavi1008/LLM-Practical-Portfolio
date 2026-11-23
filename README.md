@@ -1,7 +1,7 @@
 # PUSL3205 Practical Portfolio
 
-**Student:** Ambala Dulanjana
-**Student number:** [redacted] 
+**Student:** [Ambala Dulanjana]
+**Student number:** [[redacted]] 
 **Module:** PUSL3205 — Large Language Models and Generative AI
 
 This individual portfolio records my practical work across the module. Each lab section documents the objective, implementation, evidence, observations, and learning outcomes. Content marked with square brackets is a prompt for me to complete; it is not a claim that an activity has already been done.

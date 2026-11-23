@@ -1,0 +1,16 @@
+{
+  "vocab_size": 40,
+  "block_size": 32,
+  "n_embd": 32,
+  "n_head": 2,
+  "n_layer": 1,
+  "dropout": 0.1,
+  "seed": 42,
+  "sample_size": 150,
+  "train_stories": 135,
+  "validation_stories": 15,
+  "training_steps": 2,
+  "tokenization": "character-level",
+  "validation_loss": 3.650084137916565,
+  "character_perplexity": 38.47790336346256
+}

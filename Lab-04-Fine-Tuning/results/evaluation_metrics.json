@@ -1,0 +1,7 @@
+{
+  "eval_loss": 0.0016505352687090635,
+  "eval_entropy": 0.013360202159141986,
+  "eval_mean_token_accuracy": 1.0,
+  "eval_num_tokens": 384134.0,
+  "perplexity": 1.0016518981517715
+}

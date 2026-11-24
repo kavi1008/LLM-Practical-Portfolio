@@ -1,0 +1,30 @@
+{
+  "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+  "dataset_id": "Sharmendra/customer-chat-customized",
+  "seed": 42,
+  "gpu_name": "Tesla T4",
+  "gpu_memory_gib": 14.56,
+  "gpu_compute_capability": [
+    7,
+    5
+  ],
+  "compute_dtype": "torch.float16",
+  "quantization": "4-bit NF4 QLoRA",
+  "train_conversations": 400,
+  "validation_conversations": 48,
+  "training_qa_examples": 1386,
+  "validation_qa_examples": 164,
+  "heldout_test_questions": 8,
+  "unseen_questions": 3,
+  "evaluation_loss": 0.0016505352687090635,
+  "perplexity": 1.0016518981517715,
+  "package_versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.0",
+    "datasets": "5.0.1",
+    "peft": "0.22.0",
+    "trl": "1.18.2",
+    "accelerate": "1.16.0",
+    "bitsandbytes": "0.50.2"
+  }
+}

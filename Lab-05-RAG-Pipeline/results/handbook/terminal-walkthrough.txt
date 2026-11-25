@@ -1,0 +1,13 @@
+$ python rag_pipeline.py
+Entered: What is the name of CS305.3 in the Computer Science degree?
+
+Ask a university question (or exit):
+Answer (dense): CS305.3 is Programming Languages and Compiler Design 3 Core. [1]
+[1] COMPUTING AWARD HANDBOOK_MOHE (2).pdf, page 13
+
+Ask a university question (or exit):
+$ python rag_pipeline.py --mode hybrid "How many credits is MM 1029 worth?"
+
+Answer (hybrid): MM 1029 Dissertation is worth 5 credits. [1] [2]
+[1] COMPUTING AWARD HANDBOOK_MOHE (2).pdf, page 19
+[2] COMPUTING AWARD HANDBOOK_MOHE (2).pdf, page 19

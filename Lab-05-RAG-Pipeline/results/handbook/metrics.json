@@ -1,0 +1,46 @@
+{
+  "started_utc": "2026-11-25T11:13:40.956660+00:00",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "python": "3.12.16",
+  "model_ids": {
+    "qwen3-embedding:0.6b": "ac6da0dfba84a81fdbfbaf330198c33cd77c4cdfc53e8bc50eb581914a15621d",
+    "llama3.2:3b": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72"
+  },
+  "chunk_words": 120,
+  "overlap_words": 25,
+  "source_pdf": "COMPUTING AWARD HANDBOOK_MOHE (2).pdf",
+  "source_sha256": "e420ab94c4409ebdb2981b46a0bf883483aa6aff57a6c837bc6f461cb4fd86e3",
+  "content_pages": 19,
+  "top_k": 5,
+  "chunks": 47,
+  "methods": {
+    "dense": {
+      "questions": 15,
+      "answerable": 12,
+      "unanswerable": 3,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.9583333333333334,
+      "fact_match_count": 12,
+      "all_gold_evidence_cited_count": 9,
+      "correct_abstentions": 3,
+      "mean_retrieval_ms": 35.1562639332163,
+      "median_retrieval_ms": 32.30429199993523,
+      "mean_end_to_end_ms": 2593.743961200016,
+      "median_end_to_end_ms": 2485.7291669995902
+    },
+    "hybrid": {
+      "questions": 15,
+      "answerable": 12,
+      "unanswerable": 3,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.8916666666666667,
+      "fact_match_count": 14,
+      "all_gold_evidence_cited_count": 9,
+      "correct_abstentions": 3,
+      "mean_retrieval_ms": 38.594452733256425,
+      "median_retrieval_ms": 33.00104200025089,
+      "mean_end_to_end_ms": 3035.1797276667035,
+      "median_end_to_end_ms": 2916.0592909993284
+    }
+  }
+}

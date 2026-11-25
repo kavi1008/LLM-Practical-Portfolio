@@ -1,0 +1,19 @@
+Lab 5 independent recheck on 25 November 2026
+
+PASS: All four Python scripts compile. The saved requirements are satisfied in rag_env, and pip check reports no broken requirements.
+PASS: The local PDF matches the lecturer’s original byte for byte. All 14 annotated excerpts were checked against their original PDF pages. Page 20 has only the footer.
+PASS: A clean Chroma rebuild produced the same 47 chunks, covering handbook PDF pages 1–19 only.
+PASS: The current Ollama service uses both Lab Sheet 5 model versions, with the same digests used in both runs.
+PASS: All 30 generated answers, raw outputs, top-five passages and citations are identical to the original run. Recall@5, MRR@5 and coverage independently recalculate from the saved passages.
+dense: Recall@5 1.000, MRR@5 0.958, reviewed correctness 12/15, all evidence cited 9/12, median retrieval 32.3 ms first run / 36.6 ms recheck, median total 2.49 s first run / 2.88 s recheck.
+hybrid: Recall@5 1.000, MRR@5 0.892, reviewed correctness 14/15, all evidence cited 9/12, median retrieval 33.0 ms first run / 33.8 ms recheck, median total 2.92 s first run / 3.25 s recheck.
+PASS: Both command-line modes worked from the rebuilt index. The verified demo citations are handbook pages 13 and 19.
+PASS: Local links resolve for the setup instructions, code, architecture and report, dataset, experimental results, and demo evidence.
+
+Browser retest
+PASS: Local copy builds the index and suggests the five-credit question in the default mode.
+PASS: A different PDF is rejected and does not enable chat.
+PASS: The original lecturer PDF can be uploaded and indexed.
+PASS: The dense mode answers the CS305.3 question and cites handbook page 13.
+PASS: The hybrid mode finds the five-credit Dissertation and cites handbook page 19.
+PASS: The handbook chat abstains when asked about an unlisted tuition fee.

@@ -1,0 +1,31 @@
+question_id,mode,correct,review_note
+Q01,dense,1,It gives the correct module title and cites Computer Science page 13. It also repeats the credit and type cells without labels.
+Q01,hybrid,0,It abstains although the correct row is in the first two passages.
+Q02,dense,1,It gives the correct six credits and cites the MIS project row on page 8.
+Q02,hybrid,1,It gives the correct six credits and cites the MIS project row on page 8.
+Q03,dense,1,It gives Software Verification and Validation. The extra cells 3 and Core are from the same source row on page 10.
+Q03,hybrid,1,It gives Software Verification and Validation and cites page 10. It also repeats the credit and type cells without labels.
+Q04,dense,1,It gives the correct five credits and cites the Multimedia Dissertation on page 19.
+Q04,hybrid,1,It gives the correct five credits and both citations point to the Multimedia Dissertation on page 19.
+Q05,dense,0,It abstains even though the Computer Science core row is first.
+Q05,hybrid,1,It correctly says core in Computer Science and cites page 14.
+Q06,dense,0,It abstains even though the Computer Networks core row is first.
+Q06,hybrid,1,Core is the correct requested classification and page 16 supports it. The extra citation to Computer Science page 13 is misleading because that row is elective.
+Q07,dense,1,The 90 days are correct and supported by page 18. The extra page 19 citation lists the internship but lacks its duration.
+Q07,hybrid,1,The 90 days and Year 3 agree with the cited Multimedia overview on page 18.
+Q08,dense,1,It correctly names Victoria University and cites page 2.
+Q08,hybrid,1,It correctly names Victoria University and cites page 2.
+Q09,dense,1,It correctly identifies prior faculty board approval and cites the supporting note on page 14.
+Q09,hybrid,1,It correctly identifies prior faculty board approval and cites the supporting note on page 14.
+Q10,dense,1,All three qualifications match the cited Software Engineering overview on page 9.
+Q10,hybrid,1,All three qualifications match the cited Software Engineering overview on page 9.
+Q11,dense,1,Both facts are correct. The cited page 19 supports the project credits only. The duration citation to page 18 is missing.
+Q11,hybrid,1,Both facts are correct. It cites the duration on page 18 but points to an MIS passage for the project instead of page 19.
+Q12,dense,0,It correctly describes the GPA rule but omits the requested six-credit value.
+Q12,hybrid,1,It gives the six credits and the correct GPA rule. It cites page 11 for the rule but omits page 10 for the credits.
+Q13,dense,1,It correctly abstains because tuition is absent from the handbook.
+Q13,hybrid,1,It correctly abstains because tuition is absent from the handbook.
+Q14,dense,1,It correctly abstains because the requested module code is absent.
+Q14,hybrid,1,It correctly abstains because the requested module code is absent.
+Q15,dense,1,It correctly abstains because the handbook gives no closing date for the next intake.
+Q15,hybrid,1,It correctly abstains because the handbook gives no closing date for the next intake.

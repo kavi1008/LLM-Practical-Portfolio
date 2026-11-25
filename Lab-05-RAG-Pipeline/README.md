@@ -94,7 +94,7 @@ python -m streamlit run app.py --server.address 127.0.0.1 --server.port 8516 --s
 
 Hybrid answered more questions correctly in this run. Dense placed the first supporting passage higher on average and had a shorter end-to-end response time. For `MM 1029`, hybrid moved the correct chunk from second to first. Checking the cited pages separately showed that both methods still missed some references.
 
-![Lab 5 chat showing the uploaded handbook, both retrieval modes, and the page 19 citation](screenshots/handbook-chat.png)
+
 
 - [Technical report and architecture diagram](technical-report.md)
 - [Evaluation questions and reference pages](data/handbook_questions.json)

@@ -20,7 +20,7 @@ from calendar_tools import ZONE, calendar_service, create_event, event_details, 
 from calculator_agent import open_calculator
 
 ROOT = Path(__file__).resolve().parent
-LAB5 = ROOT.parent.parent / "Lab-05-RAG-Pipeline"
+LAB5 = ROOT.parent.parent / "Lab-05-RAG-Pipeline" / "other"
 WORKSPACE = ROOT / "workspace"
 MEMORY_DB = ROOT / ".lab06" / "memory.sqlite3"
 

@@ -25,7 +25,7 @@ I added SQLite so the agent could save a fact and find it later. The test starte
 
 ## Part C — University handbook search
 
-I connected the agent to my [Lab 5 RAG pipeline](../Lab-05-RAG-Pipeline/rag_pipeline.py). When asked which Australian university was named as a partner of the Faculty of Computing, the agent answered **Victoria University** and cited **PDF page 2**. The page reference made it possible to check the answer against the handbook. [RAG test](other/results/part-c-rag.txt)
+I connected the agent to my [Lab 5 RAG pipeline](../Lab-05-RAG-Pipeline/other/rag_pipeline.py). When asked which Australian university was named as a partner of the Faculty of Computing, the agent answered **Victoria University** and cited **PDF page 2**. The page reference made it possible to check the answer against the handbook. [RAG test](other/results/part-c-rag.txt)
 
 ## Part D — Google Calendar
 

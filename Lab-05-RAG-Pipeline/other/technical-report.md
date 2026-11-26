@@ -79,4 +79,4 @@ This lab separates retrieval from answer generation. Recall measures whether the
 
 ## Live demonstration
 
-Run the [Group 1 activity](README.md#6-run-the-group-1-activity). Ask about `CS305.3` in dense mode and `MM 1029` in hybrid mode. Show the handbook passages on pages 13 and 19. Try the upload with the original lecturer file, then ask an unanswerable tuition question. [Group 1 notebook](notebooks/Lab05_Group_Activity.ipynb), [browser screenshot](screenshots/handbook-chat.png), [terminal demonstration](results/handbook/terminal-walkthrough.txt).
+Run the [Group 1 activity](../README.md#on-a-local-computer). Ask about `CS305.3` in dense mode and `MM 1029` in hybrid mode. Show the handbook passages on pages 13 and 19. Try the upload with the original lecturer file, then ask an unanswerable tuition question. [Group 1 notebook](../notebooks/Lab05_Group_Activity.ipynb), [browser screenshot](../screenshots/handbook-chat.png), [terminal demonstration](results/handbook/terminal-walkthrough.txt).

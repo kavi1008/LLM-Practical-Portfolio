@@ -1,0 +1,7 @@
+Lab 6 Part D. Type exit to quit.
+You: [Tool: propose_calendar_event] Proposal prepared. The application will show it for explicit approval.
+Agent: Proposed on the primary Google Calendar: Lab 6 Calendar Test
+2026-11-27T14:00:00+05:30 to 2026-11-27T14:15:00+05:30 (Asia/Colombo)
+Type CONFIRM EVENT to create it or CANCEL EVENT to discard it.
+You: Agent: Pending event cleared.
+You:

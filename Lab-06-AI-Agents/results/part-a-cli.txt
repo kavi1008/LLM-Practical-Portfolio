@@ -1,0 +1,23 @@
+You: What is the date and time now?
+[Tool: date_and_time] Thursday, 2026-11-26 23:49:37 +0530
+Agent: The current date and time is Thursday, November 26, 2026, 23:49:37 IST.
+You: Find all PDF files in fixtures.
+[Tool: find_files] fixtures/handbook.pdf
+Agent: The PDF files found in the "fixtures" directory are:
+
+* handbook.pdf
+
+Please note that the file "handbook.pdf" is located in the "fixtures" directory.
+You: Create a text file named lab06-evidence.txt with Hello World.
+[Tool: create_text_file] Created lab06-evidence.txt.
+Agent: Created lab06-evidence.txt.
+You: Show my computer specifications.
+[Tool: system_information] macOS 27.0.1 | Apple M2 (arm64) | 16 GiB RAM
+Agent: Your computer is running macOS 27.0.1, is equipped with an Apple M2 processor, and has 16 GiB of RAM.
+You: Calculate 25 × 4.
+Calculator tool called: 25 × 4
+[Tool: open_calculator] 100
+Agent: The result of 25 × 4 is 100.
+You: Open TextEdit and write Hello Students.
+[Tool: write_in_textedit] Opened the requested text in TextEdit.
+Agent: Opened the requested text in TextEdit.

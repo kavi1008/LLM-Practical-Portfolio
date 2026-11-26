@@ -1,0 +1,9 @@
+You: What is my name?
+[Tool: memory_search] I do not have that fact in memory.
+Agent: I do not have that fact in memory.
+You: My name is Alex.
+[Tool: remember_fact] Remembered name.
+Agent: Remembered name.
+You: What is my name?
+[Tool: memory_search] Alex
+Agent: Your name is Alex.

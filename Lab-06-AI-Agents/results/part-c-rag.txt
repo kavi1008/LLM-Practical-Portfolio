@@ -1,0 +1,6 @@
+Lab 6 Part C. Type exit to quit.
+You: [Tool: rag_search] According to Passage [1], the university in Australia that is named as a partner of the Faculty of Computing is Victoria University.
+[1] COMPUTING AWARD HANDBOOK_MOHE (2).pdf, PDF page 2
+Agent: According to Passage [1], the university in Australia that is named as a partner of the Faculty of Computing is Victoria University.
+[1] COMPUTING AWARD HANDBOOK_MOHE (2).pdf, PDF page 2
+You:

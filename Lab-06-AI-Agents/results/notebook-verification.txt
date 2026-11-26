@@ -1,0 +1,57 @@
+## Part A — Calculator and desktop tools
+You: Calculate 25 × 4.
+Calculator tool called: 25 × 4
+[Tool: open_calculator] 100
+Agent: The result of 25 × 4 is 100.
+You: What is the date and time now?
+[Tool: date_and_time] Friday, 2026-11-27 00:00:27 +0530
+Agent: The current date and time is Friday, November 27, 2026, 12:00 AM (UTC+5:30).
+You: Open TextEdit and write Hello Students.
+[Tool: write_in_textedit] Opened the requested text in TextEdit.
+Agent: Opened the requested text in TextEdit.
+You: Find all PDF files in fixtures.
+[Tool: find_files] fixtures/handbook.pdf
+Agent: The PDF files found in the "fixtures" directory are:
+
+* handbook.pdf
+
+Please note that the file "handbook.pdf" is located in the "fixtures" directory.
+You: Create a text file named lab6-demo-fd5c9b97.txt with Hello World.
+[Tool: create_text_file] Created lab6-demo-fd5c9b97.txt.
+Agent: Created lab6-demo-fd5c9b97.txt.
+You: Show my computer specifications.
+[Tool: system_information] macOS 27.0.1 | Apple M2 (arm64) | 16 GiB RAM
+Agent: Your computer is running macOS 27.0.1, is equipped with an Apple M2 processor, and has 16 GiB of RAM.
+## Part B — SQLite memory
+[Tool: memory_search] I do not have that fact in memory.
+[Tool: remember_fact] Remembered name.
+[Tool: memory_search] Alex
+I do not have that fact in memory.
+Remembered name.
+Your name is Alex.
+## Part C — University handbook RAG
+[Tool: rag_search] According to Passage [1], the university in Australia that is named as a partner of the Faculty of Computing is Victoria University.
+[1] COMPUTING AWARD HANDBOOK_MOHE (2).pdf, PDF page 2
+According to Passage [1], the university in Australia that is named as a partner of the Faculty of Computing is Victoria University.
+[1] COMPUTING AWARD HANDBOOK_MOHE (2).pdf, PDF page 2
+## Part D — Google Calendar
+test_cancel_discards_pending_event (test_calendar.CalendarTests.test_cancel_discards_pending_event) ... ok
+test_event_requires_explicit_confirmation (test_calendar.CalendarTests.test_event_requires_explicit_confirmation) ... ok
+test_lists_paginated_schedule_with_colombo_bounds (test_calendar.CalendarTests.test_lists_paginated_schedule_with_colombo_bounds) ... ok
+test_rejects_end_before_start (test_calendar.CalendarTests.test_rejects_end_before_start) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.023s
+
+OK
+test_cancel_discards_pending_event (test_calendar.CalendarTests.test_cancel_discards_pending_event) ... ok
+test_event_requires_explicit_confirmation (test_calendar.CalendarTests.test_event_requires_explicit_confirmation) ... ok
+test_lists_paginated_schedule_with_colombo_bounds (test_calendar.CalendarTests.test_lists_paginated_schedule_with_colombo_bounds) ... ok
+test_rejects_end_before_start (test_calendar.CalendarTests.test_rejects_end_before_start) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.023s
+
+OK
+CompletedProcess(args=['~/Desktop/LLM/LLM-Practical-Portfolio/Lab-06-AI-Agents/.venv/bin/python', '-m', 'unittest', '-v', 'test_calendar.py'], returncode=0)Live Calendar test skipped. Enable it after OAuth authorization.
+All enabled notebook cells passed through the Jupyter kernel.

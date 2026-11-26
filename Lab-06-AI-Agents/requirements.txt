@@ -1,0 +1,7 @@
+langchain==1.5.2
+langchain-ollama==1.2.0
+PyAutoGUI==0.9.54
+langchain-chroma==1.2.0
+pymupdf==2.1
+google-api-python-client==2.202.0
+google-auth-oauthlib==1.5.0

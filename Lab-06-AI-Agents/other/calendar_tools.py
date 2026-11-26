@@ -24,7 +24,7 @@ def calendar_service(*, authorize=False):
         credentials.refresh(Request())
     if not credentials or not credentials.valid:
         if not authorize or not CREDENTIALS.is_file():
-            raise ValueError("Place your Desktop OAuth credentials.json in Lab 6 and run python calendar_tools.py --authorize.")
+            raise ValueError("Place your Desktop OAuth credentials.json in Lab 6 other/ and run python other/calendar_tools.py --authorize.")
         flow = InstalledAppFlow.from_client_secrets_file(str(CREDENTIALS), SCOPES)
         credentials = flow.run_local_server(port=0)
     if not TOKEN.is_file() or TOKEN.read_text() != credentials.to_json():
@@ -87,6 +87,6 @@ def create_event(service, event):
 
 if __name__ == "__main__":
     if sys.argv[1:] != ["--authorize"]:
-        raise SystemExit("Usage: python calendar_tools.py --authorize")
+        raise SystemExit("Usage: python other/calendar_tools.py --authorize")
     calendar_service(authorize=True)
     print("Google Calendar authorized.")

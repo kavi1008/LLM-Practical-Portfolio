@@ -17,35 +17,5 @@ This portfolio follows my work across the six practical labs. I started by train
 
 [Final reflection](Final-Reflection.md)
 
-## Portfolio layout
 
-```text
-LLM-Practical-Portfolio/
-├── README.md
-├── Lab-01-Machine-Learning/
-│   ├── README.md
-│   ├── notebooks/
-│   └── screenshots/
-├── Lab-02-LLM-Everyday-Life/
-│   ├── FoodLoop_App/
-│   └── screenshots/
-├── Lab-03-Tiny-Transformer/
-│   ├── README.md
-│   ├── notebooks/
-│   └── results/
-├── Lab-04-Fine-Tuning/
-│   ├── README.md
-│   ├── notebooks/
-│   └── results/
-├── Lab-05-RAG-Pipeline/
-│   ├── README.md
-│   ├── notebooks/
-│   ├── other/
-│   └── screenshots/
-├── Lab-06-AI-Agents/
-│   ├── README.md
-│   ├── notebooks/
-│   ├── other/
-│   └── screenshots/
-└── Final-Reflection.md
-```
+

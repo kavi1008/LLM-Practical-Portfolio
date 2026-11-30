@@ -9,7 +9,7 @@ This portfolio follows my work across the six practical labs. I started by train
 | Lab | What I worked on |
 | --- | --- |
 | [1 — Machine Learning](Lab-01-Machine-Learning/README.md) | Trained a sentiment classifier and checked its mistakes using a confusion matrix. |
-| [2 — AI in Everyday Challenges](Lab-02-LLM-Everyday-Life/README.md) | Designed FoodLoop with my group to help students keep track of food and use it before it goes to waste. |
+| [2 — AI in Everyday Challenges](Lab-02-LLM-Everyday-Life/FoodLoop_App/) | Designed FoodLoop with my group to help students keep track of food and use it before it goes to waste. |
 | [3 — Tiny Transformer](Lab-03-Tiny-Transformer/README.md) | Trained a small character-level model and compared its loss curves and generated stories. |
 | [4 — Fine-Tuning](Lab-04-Fine-Tuning/README.md) | Used QLoRA for a customer support task and compared replies from the base and fine-tuned models. |
 | [5 — RAG Pipeline](Lab-05-RAG-Pipeline/README.md) | Built a handbook assistant with page citations and compared dense and hybrid search. |
@@ -27,12 +27,7 @@ LLM-Practical-Portfolio/
 │   ├── notebooks/
 │   └── screenshots/
 ├── Lab-02-LLM-Everyday-Life/
-│   ├── README.md
-│   ├── group-activity/
-│   │   ├── group-members.md
-│   │   ├── activity-outcomes.md
-│   │   ├── discussion-summary.md
-│   │   └── FoodLoop_App/
+│   ├── FoodLoop_App/
 │   └── screenshots/
 ├── Lab-03-Tiny-Transformer/
 │   ├── README.md

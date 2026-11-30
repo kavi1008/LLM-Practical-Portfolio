@@ -8,7 +8,7 @@ I used the same habit in Labs 3 and 4. For the tiny transformer, I checked the l
 
 ## Working on FoodLoop as a group
 
-For Lab 2, we designed an app around a problem students can run into after shopping. It is easy to forget what is already in the fridge and buy more than you can use. The prototype made the idea easier to explain because we could show an inventory, a reminder, and a decision about what to cook or share. I also learned that a feature like a shopping suggestion needs a record of what was bought, used, and wasted. Our prototype could demonstrate that with a simple rule, and the slides sketched how a trained model and an LLM could help later. [Lab 2 group work](Lab-02-LLM-Everyday-Life/README.md)
+For Lab 2, we designed an app around a problem students can run into after shopping. It is easy to forget what is already in the fridge and buy more than you can use. The prototype made the idea easier to explain because we could show an inventory, a reminder, and a decision about what to cook or share. I also learned that a feature like a shopping suggestion needs a record of what was bought, used, and wasted. Our prototype could demonstrate that with a simple rule, and the slides sketched how a trained model and an LLM could help later. [Lab 2 group work](Lab-02-LLM-Everyday-Life/FoodLoop_App/)
 
 ## Searching documents and using tools
 
